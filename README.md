@@ -35,18 +35,18 @@ The project is structured with separate JavaScript functions to manage calculati
 
 The project uses separate functions to organize the calculation logic and improve code readability and maintainability.
 
-| Function | Description |
-|---|---|
-| `main()` | Controls the main calculation process |
-| `qale()` | Identifies and dispatches the selected operation |
-| `add()` | Performs addition |
-| `subtract()` | Performs subtraction |
-| `multiply()` | Performs multiplication |
-| `divide()` | Performs division and handles division by zero |
-| `percent()` | Calculates percentages |
-| `manageInputs()` | Controls input availability |
-| `del()` | Removes the last character |
-| `AC()` | Clears all inputs and resets the calculator |
+| Function         | Description                                      |
+| ---------------- | ------------------------------------------------ |
+| `main()`         | Controls the main calculation process            |
+| `qale()`         | Identifies and dispatches the selected operation |
+| `add()`          | Performs addition                                |
+| `subtract()`     | Performs subtraction                             |
+| `multiply()`     | Performs multiplication                          |
+| `divide()`       | Performs division and handles division by zero   |
+| `percent()`      | Calculates percentages                           |
+| `manageInputs()` | Controls input availability                      |
+| `del()`          | Removes the last character                       |
+| `AC()`           | Clears all inputs and resets the calculator      |
 
 ## Tools & Technologies
 
@@ -113,18 +113,18 @@ GitHub: [AliGholipoor2880](https://github.com/AliGholipoor2880)
 
 در این پروژه از توابع مجزا برای سازمان‌دهی منطق محاسبات و افزایش خوانایی و نگهداری آسان‌تر کد استفاده شده است.
 
-| نام تابع | توضیحات |
-|---|---|
-| `main()` | مدیریت فرآیند اصلی محاسبات |
-| `qale()` | تشخیص و هدایت عملیات انتخاب‌شده |
-| `add()` | انجام عملیات جمع |
-| `subtract()` | انجام عملیات تفریق |
-| `multiply()` | انجام عملیات ضرب |
-| `divide()` | انجام عملیات تقسیم و مدیریت تقسیم بر صفر |
-| `percent()` | محاسبه درصد |
-| `manageInputs()` | مدیریت وضعیت فعال و غیرفعال بودن فیلدها |
-| `del()` | حذف آخرین کاراکتر |
-| `AC()` | پاک‌کردن تمام ورودی‌ها و بازنشانی ماشین‌حساب |
+| نام تابع         | توضیحات                                      |   |   |
+| ---------------- | -------------------------------------------- | - | - |
+| `main()`         | مدیریت فرآیند اصلی محاسبات                   |   |   |
+| `qale()`         | تشخیص و هدایت عملیات انتخاب‌شده              |   |   |
+| `add()`          | انجام عملیات جمع                             |   |   |
+| `subtract()`     | انجام عملیات تفریق                           |   |   |
+| `multiply()`     | انجام عملیات ضرب                             |   |   |
+| `divide()`       | انجام عملیات تقسیم و مدیریت تقسیم بر صفر     |   |   |
+| `percent()`      | محاسبه درصد                                  |   |   |
+| `manageInputs()` | مدیریت وضعیت فعال و غیرفعال بودن فیلدها      |   |   |
+| `del()`          | حذف آخرین کاراکتر                            |   |   |
+| `AC()`           | پاک‌کردن تمام ورودی‌ها و بازنشانی ماشین‌حساب |   |   |
 
 ## ابزارها و تکنولوژی‌ها
 
