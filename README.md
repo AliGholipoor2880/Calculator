@@ -61,7 +61,7 @@ This project was developed as a practical exercise to improve JavaScript program
 
 ## Live Demo
 
-[Calculator - Live Demo](#https://aligholipoor2880.github.io/Calculator/)
+[Calculator - Live Demo](https://aligholipoor2880.github.io/Calculator/)
 
 ## Developer
 
@@ -139,7 +139,7 @@ GitHub: [AliGholipoor2880](https://github.com/AliGholipoor2880)
 
 ## مشاهده آنلاین
 
-[مشاهده ماشین حساب - Live Demo](#https://aligholipoor2880.github.io/Calculator/)
+[مشاهده ماشین حساب - Live Demo](https://aligholipoor2880.github.io/Calculator/)
 
 ## توسعه‌دهنده
 
